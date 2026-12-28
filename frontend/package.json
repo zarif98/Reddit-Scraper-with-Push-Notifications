@@ -23,7 +23,7 @@
     "eslint-config-next": "16.5.3",
     "json-schema-to-typescript": "^15.0.4",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^7"
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
